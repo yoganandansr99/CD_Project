@@ -1,0 +1,26 @@
+# Compiler Design & Operator Grammar Project
+# Requirements for running the applications
+
+# Core Requirements
+# Python 3.7+ (built-in modules only)
+
+# No external dependencies required!
+# This project uses only Python standard library:
+# - tkinter (GUI framework - included with Python)
+# - sys, os, re (standard library modules)
+
+# Installation Instructions:
+# 1. Ensure Python 3.7+ is installed
+# 2. Ensure tkinter is installed (usually included with Python)
+#    - On Ubuntu/Debian: sudo apt-get install python3-tk
+#    - On Fedora: sudo dnf install python3-tkinter
+#    - On macOS: tkinter is included with Python from python.org
+#    - On Windows: tkinter is included with Python installer
+
+# To verify tkinter is installed, run:
+# python -c "import tkinter; print('tkinter is installed')"
+
+# Running the Applications:
+# python tiny_compiler.py
+# python simple_grammar_ui.py
+# python arithmetic_grammar_ui.py
